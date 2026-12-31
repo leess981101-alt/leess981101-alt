@@ -10,10 +10,24 @@
 <br/>
 
 <a href="https://leess981101-alt.github.io/">
-  <img src="https://leess981101-alt.github.io/forma-lab/assets/images/forma-07-4f3373482a78.png" alt="Shanshan Li · Forma Lab · Solid μ² Two-Photon Printing" width="100%" />
+  <img src="https://leess981101-alt.github.io/assets/images/forma-07-4f3373482a78.png" alt="Shanshan Li · Forma Lab · Solid μ² Two-Photon Printing" width="100%" />
 </a>
 
 </div>
+
+---
+
+### Physical Prototype · 实物照片
+
+<p align="center">
+  <a href="https://leess981101-alt.github.io/">
+    <img src="https://leess981101-alt.github.io/assets/images/physical-prototype.jpg" alt="Millimeter-scale two-photon printed micro-lattice held between fingertips" width="380" />
+  </a>
+</p>
+
+<p align="center">
+  <sub><b>Real Photograph · 实物实拍</b> — Millimeter-scale micro-lattice fabricated via two-photon 3D laser printing, held between fingertips to show true physical scale.</sub>
+</p>
 
 ---
 
@@ -37,7 +51,7 @@
 
 <p align="center">
   <a href="https://leess981101-alt.github.io/projects/airway-robotics/index.html">
-    <img src="https://leess981101-alt.github.io/forma-lab/assets/images/forma-08-d7e6cdd53d69.png" alt="Preclinical Airway Sampling Workflow" width="100%" />
+    <img src="https://leess981101-alt.github.io/assets/images/forma-08-d7e6cdd53d69.png" alt="Preclinical Airway Sampling Workflow" width="100%" />
   </a>
 </p>
 
